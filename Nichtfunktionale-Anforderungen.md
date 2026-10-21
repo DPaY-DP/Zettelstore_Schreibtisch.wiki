@@ -15,9 +15,9 @@ Die Messung erfolgt über die Devtools im Browser/Applikation.
 
 Vorbedingung: Der Zettelstore ist geöffnet.
 
-Eingabe: Verschieben eines Zettels.  
+Eingabe: Verschieben eines Zettels oder zoomen.  
 
-Ergebnis: Der Zettel ändert seine Position auf dem Schreibtisch-Canvas.  
+Ergebnis: Der Zettel ändert seine Position auf dem Schreibtisch-Canvas oder es wird gezoomt. 
 
 Akzeptanzkriterien: Das System reagiert auf verschieben und Zoomen innerhalb von 200ms.
 
