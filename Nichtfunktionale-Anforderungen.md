@@ -30,7 +30,7 @@ Ergebnis: Die jeweils andere Ansicht wird mit den gleichen Zetteln angezeigt.
 
 Akzeptanzkriterien: Der Ansichtswechsel findet ohne Datenverlust statt.
 
-### NFA 4. Das System soll in den aktuellen Versionen von Chrome (156.0.8078.47) und Firefox (158.0) vollständig bedienbar sein
+### NFA 4. Das System soll in den aktuellen Versionen von Chrome (156.0.8078.47/.48) und Firefox (158.0) vollständig bedienbar sein
 Vorbedingung: Der Zettelstore ist geöffnet.
 
 Eingabe: -  
