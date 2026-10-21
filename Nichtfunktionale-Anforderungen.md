@@ -3,7 +3,7 @@ Die Messung erfolgt über die Devtools im Browser/Applikation.
 
 Vorbedingung: Der Zettelstore ist geöffnet.
 
-Eingabe: Klick auf den Button "Ansicht wechseln".
+Eingabe: Klick auf den Button "Ansicht wechseln"....
 Ergebnis: Die jeweils andere Ansicht wird mit den gleichen Zetteln angezeigt.
 
 Akzeptanzkriterien: Der Ansichtswechsel findet unter 3 Sekunden statt.
