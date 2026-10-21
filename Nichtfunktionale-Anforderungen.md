@@ -17,9 +17,9 @@ Vorbedingung: Der Zettelstore ist geöffnet.
 
 Eingabe: Verschieben eines Zettels.  
 
-Ergebnis: Das System Verschieben und Zoomen innerhalb von 200ms.
+Ergebnis: Der Zettel ändert seine Position auf dem Schreibtisch-Canvas.  
 
-Akzeptanzkriterien: Das System reagiert auf verschieben und zoomen innerhalb von 200m.
+Akzeptanzkriterien: Das System reagiert auf verschieben und Zoomen innerhalb von 200ms.
 
 ### NFA 3. Das System soll beim Ansichtswechsel keine Daten verändern oder verlieren
 Vorbedingung: Der Zettelstore ist geöffnet.
