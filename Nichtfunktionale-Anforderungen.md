@@ -10,5 +10,14 @@ Akzeptanzkriterien: Der Ansichtswechsel findet unter 3 Sekunden statt.
 
 
 ### NFA 2. Das System soll bei 500 Zetteln auf Verschieben und Zoomen innerhalb von 200ms reagieren
+Die Messung erfolgt über die Devtools im Browser/Applikation.
+
+Vorbedingung: Der Zettelstore ist geöffnet.
+
+Eingabe: Verschieben eines Zettels
+Ergebnis: Das System Verschieben und Zoomen innerhalb von 200ms.
+
+Akzeptanzkriterien: Das System reagiert auf verschieben und zoomen innerhalb von 200m.
+
 ### NFA 3. Das System soll beim Ansichtswechsel keine Daten verändern oder verlieren
 ### NFA 4. Das System soll in den aktuellen Versionen von Chrom und Firefox vollständig bedienbar sein
