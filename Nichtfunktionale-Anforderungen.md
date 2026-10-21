@@ -4,6 +4,7 @@ Die Messung erfolgt über die Devtools im Browser/Applikation.
 Vorbedingung: Der Zettelstore ist geöffnet.
 
 Eingabe: Klick auf den Button "Ansicht wechseln".  
+
 Ergebnis: Die jeweils andere Ansicht wird mit den gleichen Zetteln angezeigt.
 
 Akzeptanzkriterien: Der Ansichtswechsel findet unter 3 Sekunden statt.
@@ -14,7 +15,8 @@ Die Messung erfolgt über die Devtools im Browser/Applikation.
 
 Vorbedingung: Der Zettelstore ist geöffnet.
 
-Eingabe: Verschieben eines Zettels
+Eingabe: Verschieben eines Zettels.  
+
 Ergebnis: Das System Verschieben und Zoomen innerhalb von 200ms.
 
 Akzeptanzkriterien: Das System reagiert auf verschieben und zoomen innerhalb von 200m.
@@ -22,7 +24,8 @@ Akzeptanzkriterien: Das System reagiert auf verschieben und zoomen innerhalb von
 ### NFA 3. Das System soll beim Ansichtswechsel keine Daten verändern oder verlieren
 Vorbedingung: Der Zettelstore ist geöffnet.
 
-Eingabe: Klick auf den Button "Ansicht wechseln".
+Eingabe: Klick auf den Button "Ansicht wechseln".  
+
 Ergebnis: Die jeweils andere Ansicht wird mit den gleichen Zetteln angezeigt.
 
 Akzeptanzkriterien: Der Ansichtswechsel findet ohne Datenverlust statt.
@@ -30,7 +33,8 @@ Akzeptanzkriterien: Der Ansichtswechsel findet ohne Datenverlust statt.
 ### NFA 4. Das System soll in den aktuellen Versionen von Chrome (156.0.8078.47) und Firefox (158.0) vollständig bedienbar sein
 Vorbedingung: Der Zettelstore ist geöffnet.
 
-Eingabe: -
+Eingabe: -  
+
 Ergebnis: Der Zettelstore funktioniert wie erwartet.
 
 Akzeptanzkriterien: Der Zettelstore funktioniert wie erwartet.
