@@ -7,7 +7,7 @@
   * [Einschränkungen / Constraints](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Einschr%C3%A4nkungen-(Constraints))
   * [Positionen / Position](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Positionen-(Positions))
   * [Argument](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Argument)
-  * [Implikationen / Implications](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Implikationen-(Implications))
+  * [Konsequenzen](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Implikationen-(Implications))
   * [zugehörige Entscheidungen / related decisions](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Zugeh%C3%B6rige-Entscheidungen-(related-decisions))
   * [zugehörige Anforderungen / related requirements](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Zugeh%C3%B6rige-Anforderungen-(related-requirements))
   * [zugehörige Artefakte / related artifacts](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-zugeh%C3%B6rige-Artefakte-(related-artifacts))
