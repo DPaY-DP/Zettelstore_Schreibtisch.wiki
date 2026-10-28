@@ -1,0 +1,1 @@
+(Das Projekt erweitert den Zettelstore um eine Schreibtischansicht, bei der Zettel frei angeordnet, selbst organisiert und graphisch angepasst werden können.) Der Zettelstore hat eine einfache Darstellung der Zettel als Markdown. Organisation und finden der Zettel ist dadurch unübersichtlich und gestaltet sich schwierig. 
