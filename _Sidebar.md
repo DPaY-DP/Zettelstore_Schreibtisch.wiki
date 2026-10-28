@@ -13,6 +13,6 @@
   * [zugehörige Anforderungen / related requirements](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Zugeh%C3%B6rige-Anforderungen-(related-requirements))
   * [zugehörige Artefakte / related artifacts](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-zugeh%C3%B6rige-Artefakte-(related-artifacts))
   * [zugehörige Prinzipien / related principles](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Zugeh%C3%B6rige-Prinzipien-(related-principles))
-* **Anforderungen**
-  * [Windows](Setup-Windows)
-  * [Linux](Setup-Linux)
+* **Nicht (*) Anforderungen**
+  * [Nichtfunktionale Anforderungen](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/Nichtfunktionale-Anforderungen)
+  * [Nicht Anforderungen](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/Nicht-Anforderungen)
