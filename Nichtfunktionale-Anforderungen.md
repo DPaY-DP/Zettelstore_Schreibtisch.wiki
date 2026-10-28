@@ -21,20 +21,25 @@ Ergebnis: Der Zettel ändert seine Position auf dem Schreibtisch-Canvas oder es 
 
 Akzeptanzkriterien: Das System reagiert auf verschieben und Zoomen innerhalb von 200ms.
 
-### NFA 3. Das System soll beim Ansichtswechsel keine Daten verändern oder verlieren
-Vorbedingung: Der Zettelstore ist geöffnet.
+### NFA 3. Das System soll beim Ansichtswechsel einen konsistenten Datenstand gewährleisten.
+Vorbedingung: Der Zettelstore ist geöffnet und es wurden Änderungen an den Zetteln vorgenommen.
 
 Eingabe: Klick auf den Button "Ansicht wechseln".  
 
-Ergebnis: Die jeweils andere Ansicht wird mit den gleichen Zetteln angezeigt.
+Ergebnis: Die jeweils andere Ansicht wird mit dem aktuellen Datenstand der Zettel angezeigt. 
 
-Akzeptanzkriterien: Der Ansichtswechsel findet ohne Datenverlust statt.
+Akzeptanzkriterien: - Änderungen an Zetteln bleiben beim Ansichtswechsel erhalten
+                    - in beiden Ansichten werden die gleichen aktuellen Inhalte der     
+                      Zettel angezeigt
 
-### NFA 4. Das System soll in den aktuellen Versionen von Chrome (156.0.8078.47/.48) und Firefox (158.0) vollständig bedienbar sein
-Vorbedingung: Der Zettelstore ist geöffnet.
+### NFA 4. Das System soll in den jeweils aktuellen stabilen Versionen von  Google Chrome, Mozilla Firefox und Safari unter macOS die Nutzung der Zettelansicht und die Schreibtischansicht ermöglichen.
+Vorbedingung: Der Zettelstore ist in einem der genannten Browser geöffnet.
 
-Eingabe: -  
+Eingabe: Der Nutzer wechselt zwischen den verschiedenen Ansichten, platziert und verschiebt Zettel oder verwendet die Zoomfunktion. 
 
-Ergebnis: Der Zettelstore funktioniert wie erwartet.
+Ergebnis: Die ausgeführten Handlungen werden korrekt in den Browsern umgesetzt.
 
-Akzeptanzkriterien: Der Zettelstore funktioniert wie erwartet.
+Akzeptanzkriterien: - die Zettelansicht und die Schreibtischansicht können in allen 
+                      unterstützten Browsern verwendet werden
+                    - bei neuen Browserversionen wird die Kompatibilität erneut 
+                      überprüft
