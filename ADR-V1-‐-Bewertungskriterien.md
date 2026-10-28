@@ -1,6 +1,6 @@
 Aufgrund von unseren Nicht-funktionalen Anforderungen sind unsere Bewertungskriterien wie folgt:
 - Wartbarkeit
-- Perfomance
+- Performance
 - Schnelligkeit
 - Kompatibilität
 - Benutzerfreundlichkeit
