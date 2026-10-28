@@ -17,3 +17,5 @@
   * [Nicht Anforderungen](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/Nicht-Anforderungen)
 * **Architektur**
   * [Systemaufbau Verteilungsdiagramm](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/Systemaufbau-(Verteilungsdiagramm---Text))
+  * [Innere Architektur]
+  * [Ableitung]
