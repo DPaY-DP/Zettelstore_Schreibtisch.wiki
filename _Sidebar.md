@@ -1,4 +1,3 @@
-* [Startseite](Home)
 * **ADR V1**
   * [Problem / Issue](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Problem-(Issue))
   * [Entscheidung / Decision](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Entscheidung-(Decision))
