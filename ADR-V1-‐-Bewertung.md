@@ -41,7 +41,7 @@
 - ⁠Nicht jeder Ablauf ist linear: Benutzeraktionen können jederzeit neue Verarbeitungsschritte auslösen oder bestehende Abläufe unterbrechen.
 
 # Model View Controller (MVC)
-##Vorteile
+## Vorteile
 - ⁠Trennung von Darstellung und Daten: Die Schreibtischansicht kann anders aussehen als die ursprüngliche Zettelansicht, ohne dass die Zetteldaten selbst neu aufgebaut werden müssen.
 - ⁠Gut für interaktive Oberflächen: Benutzeraktionen wie Ansichtswechsel, Auswahl oder Öffnen eines Zettels lassen sich gezielt behandeln.
 - Gute Wartbarkeit: Die Darstellung und die Verarbeitung von Benutzeraktionen können getrennt weiterentwickelt werden.
