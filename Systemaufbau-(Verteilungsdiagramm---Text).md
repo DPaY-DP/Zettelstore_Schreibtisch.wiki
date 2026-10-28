@@ -1,2 +1,1 @@
-<img width="642" height="642" alt="WhatsApp Image 2026-10-28 at 11 40 18" src="https://github.com/user-attachments/assets/90221d27-54b9-4412-b27b-d9b266ff8ccc" />
-
+<img width="642" height="642" alt="Verteilungsdiagramm Schreibtischfunktion drawio (2)" src="https://github.com/user-attachments/assets/6e6d9a5f-21b0-4660-8583-9dc8b6622b6f" />
