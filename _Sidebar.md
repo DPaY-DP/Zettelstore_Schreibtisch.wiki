@@ -3,8 +3,8 @@
   * [Innere Architektur](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/Innere-Architektur)
 
 * **ADR V1**
-  * [Situation](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Situation)
-  * [Bewertungskriterien](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Bewertungskriterien)
+  ** [Situation](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Situation)
+  ** [Bewertungskriterien](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Bewertungskriterien)
   * [Einschränkungen / Constraints](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Einschr%C3%A4nkungen-(Constraints))
   * [Alternativen](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Alternativen)
   * [Bewertung](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Bewertung)
