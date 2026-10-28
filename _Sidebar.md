@@ -18,4 +18,3 @@
 * **Architektur**
   * [Systemaufbau Verteilungsdiagramm](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/Systemaufbau-(Verteilungsdiagramm---Text))
   * [Innere Architektur](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/Innere-Architektur)
-  * [Ableitung](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/Ableitung)
