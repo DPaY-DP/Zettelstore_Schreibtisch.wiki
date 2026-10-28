@@ -1,6 +1,6 @@
 # 2 - Schicht-Architektur
 ## Vorteile
--⁠ Einfacher Aufbau: Wenige Schichten machen die Architektur übersichtlich und erleichtern den Einstieg.
+- Einfacher Aufbau: Wenige Schichten machen die Architektur übersichtlich und erleichtern den Einstieg.
 - Geringerer Entwicklungsaufwand: Für eine überschaubare Anwendung sind weniger separate Komponenten und Schnittstellen notwendig.
 - Direkte Kommunikation: Daten können mit relativ wenig zusätzlichem Vermittlungsaufwand verarbeitet werden.
 - Gut für kleine Anwendungen: Für eine einfache Zettelansicht mit wenigen Funktionen kann dieser Aufbau ausreichen.
