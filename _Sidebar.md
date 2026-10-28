@@ -1,6 +1,6 @@
 * **ADR V1**
   * [Problem / Issue](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Problem-(Issue))
-  * [Entscheidung / Decision](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Bewertungskriterien)
+  * [Bewertungskriterien](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Bewertungskriterien)
   * [Status](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Status)
   * [Group](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Group)
   * [Annahmen / Assumptions](https://github.com/DPaY-DP/Zettelstore_Schreibtisch/wiki/ADR-V1-%E2%80%90-Annahmen-(Assumptions))
