@@ -13,6 +13,7 @@ Nachteile
 - Begrenzte Erweiterbarkeit: Klassenverwaltung, Verknüpfungen und verschiedene Zetteldarstellungen lassen sich schwieriger unabhängig erweitern, wenn die Verantwortlichkeiten nicht klar getrennt sind.
 - Performance-Risiken: Bei vielen Zetteln kann eine ungünstige Aufteilung zu unnötiger Datenübertragung oder hoher Belastung des Clients führen.
 
+
 - 3 - Schicht-Architektur
 
 
